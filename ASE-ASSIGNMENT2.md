@@ -34,5 +34,7 @@ https://github.com/Sansowj24/ASE-assignment-2/blob/master/documentation/loginWF.
 
 REGISTRATION PAGE
 
+https://github.com/Sansowj24/ASE-assignment-2/blob/master/documentation/regisWF.PNG
 
 DIRECTION PAGE
+
