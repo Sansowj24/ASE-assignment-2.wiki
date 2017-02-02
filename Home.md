@@ -5,3 +5,8 @@ THIS IS THE LOGIN PAGE
 
 This is registration page
 
+![](https://github.com/Sansowj24/ASE-assignment-2/blob/master/documentation/regis.PNG)
+
+This is forgot password page
+
+
