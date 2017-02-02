@@ -30,12 +30,10 @@ RESULTS for DIRECTIONS
 
 LOGIN PAGE
 
-https://github.com/Sansowj24/ASE-assignment-2/blob/master/documentation/loginWF.PNG
-
+![](https://github.com/Sansowj24/ASE-assignment-2/blob/master/documentation/loginWF.PNG)
 REGISTRATION PAGE
 
-https://github.com/Sansowj24/ASE-assignment-2/blob/master/documentation/regisWF.PNG
-
+![](https://github.com/Sansowj24/ASE-assignment-2/blob/master/documentation/regisWF.PNG)
 DIRECTION PAGE
 
-https://github.com/Sansowj24/ASE-assignment-2/blob/master/documentation/directionWF.PNG
+![](https://github.com/Sansowj24/ASE-assignment-2/blob/master/documentation/directionWF.PNG)
