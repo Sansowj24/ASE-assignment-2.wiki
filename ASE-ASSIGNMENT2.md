@@ -1,25 +1,26 @@
 
-THIS IS THE LOGIN PAGE
+
+This is LOGIN page
 
 ![](https://github.com/Sansowj24/ASE-assignment-2/blob/master/documentation/login.PNG)
 
-This is registration page
+This is REGISTRATION page
 
 ![](https://github.com/Sansowj24/ASE-assignment-2/blob/master/documentation/regis.PNG)
 
-This is forgot password page
+This is FORGOT PASSWORD page
 
 ![](https://github.com/Sansowj24/ASE-assignment-2/blob/master/documentation/forgot.PNG)
 
-This is auto fill 
+This is AUTO-COMPLETION 
 
 ![](https://github.com/Sansowj24/ASE-assignment-2/blob/master/documentation/src.png)
 
-This is weather 
+This is RESULTS of WEATHER
 
 ![](https://github.com/Sansowj24/ASE-assignment-2/blob/master/documentation/weather.PNG)
 
-this is directions maps
+This is RESULTS for DIRECTIONS
 
 ![](https://github.com/Sansowj24/ASE-assignment-2/blob/master/documentation/direction.PNG)
 
