@@ -38,3 +38,4 @@ https://github.com/Sansowj24/ASE-assignment-2/blob/master/documentation/regisWF.
 
 DIRECTION PAGE
 
+https://github.com/Sansowj24/ASE-assignment-2/blob/master/documentation/directionWF.PNG
