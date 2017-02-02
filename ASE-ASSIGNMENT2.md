@@ -26,3 +26,12 @@ RESULTS for DIRECTIONS
 
 ![](https://github.com/Sansowj24/ASE-assignment-2/blob/master/documentation/direction.PNG)
 
+### WIREFRAMES
+
+LOGIN PAGE
+
+
+REGISTRATION PAGE
+
+
+DIRECTION PAGE
